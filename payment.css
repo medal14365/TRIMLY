@@ -1,0 +1,148 @@
+/* paymentstyle.css - Trimly GCash payment styling */
+
+/* RESET */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* PAGE */
+html,body {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* CENTER CONTAINER */
+.payment-container {
+  width: 420px;
+  max-width: calc(100% - 40px);
+  margin: 48px auto;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 28px;
+  border-radius: 16px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.45);
+}
+
+/* HEADER */
+.payment-container h2 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+  background: linear-gradient(45deg,#ffffff,#ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.payment-container p.lead {
+  color: #e6e6e6;
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+/* QR SECTION */
+.qr-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.qr-code {
+  width: 280px;
+  height: 280px;
+  max-width: 86%;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 6px solid rgba(255,255,255,0.04);
+  background: #fff;
+  padding: 6px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.45);
+}
+
+/* AMOUNT & DETAILS */
+.amount {
+  font-size: 1.15rem;
+  color: #ffd700;
+  font-weight: 600;
+}
+
+.details {
+  font-size: 0.9rem;
+  color: #dcdcdc;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 24px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+}
+
+/* Primary (Done) */
+.btn-primary {
+  background: linear-gradient(45deg,#ffd700,#ffed4e);
+  color: #0f0f23;
+  box-shadow: 0 10px 25px rgba(255,215,0,0.15);
+}
+
+/* Secondary (Back) */
+.btn-secondary {
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* NOTE */
+.note {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: #cfcfcf;
+}
+
+/* SMALL FOOTER TEXT */
+.small {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  color: #bdbdbd;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .payment-container { padding: 20px; margin: 28px auto; }
+  .qr-code { width: 220px; height: 220px; }
+  .amount { font-size: 1.05rem; }
+  .payment-container h2 { font-size: 1.25rem; }
+}
+
+/* ACCESSIBILITY focus states */
+a.btn:focus, button.btn:focus, .btn:focus {
+  outline: 3px solid rgba(255,215,0,0.25);
+  outline-offset: 3px;
+}
+
+/* small visual tweak for image missing fallback */
+.qr-code:empty {
+  display: inline-block;
+  width: 260px;
+  height: 260px;
+  background: linear-gradient(180deg,#fff,#f6f6f6);
+  border-radius: 12px;
+}

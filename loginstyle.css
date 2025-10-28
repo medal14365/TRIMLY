@@ -1,0 +1,89 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .login-container {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 40px;
+        border-radius: 20px;
+        width: 350px;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    h2 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        background: linear-gradient(45deg, #ffffff, #ffd700);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .form-group {
+        text-align: left;
+        margin-bottom: 20px;
+    }
+    label {
+        display: block;
+        margin-bottom: 5px;
+        color: #ffd700;
+        font-weight: 500;
+    }
+    input {
+        width: 100%;
+        padding: 12px;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+        color: #fff;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+    }
+    input:focus {
+        border-color: #ffd700;
+        outline: none;
+        background: rgba(255, 255, 255, 0.15);
+    }
+    .submit-btn {
+        width: 100%;
+        padding: 12px;
+        background: linear-gradient(45deg, #ffd700, #ffed4e);
+        color: #0f0f23;
+        border: none;
+        border-radius: 25px;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+    .submit-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3);
+    }
+    .error-message {
+        color: #ff4d4d;
+        margin-bottom: 15px;
+        font-size: 0.9rem;
+    }
+    .switch-section {
+        margin-top: 15px;
+        font-size: 0.9rem;
+    }
+    .switch-section a {
+        color: #ffd700;
+        text-decoration: none;
+        font-weight: 500;
+    }
+    .switch-section a:hover {
+        text-decoration: underline;
+    }
